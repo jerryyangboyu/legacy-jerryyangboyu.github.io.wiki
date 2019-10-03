@@ -43,8 +43,12 @@ A：项目思路和个人简介，戳此
 
 ## 推荐资源
 [哈佛大学公开课CS50](https://www.bilibili.com/video/av50186576)
+
 [麻省理工的算法课程](https://www.bilibili.com/video/av48922404/)
+
 [极客时间的算法课程](https://www.bilibili.com/video/av55601505/)
+
 [C++课程(自己搬运上传)](https://www.bilibili.com/video/av48422719/)
+
 [Python从入门到实践](https://portal.yangboyu.net/static/document/CourseBook/Programming_in_Python.pdf)
 
